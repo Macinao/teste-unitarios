@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: spring
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/produto
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 5000
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.testes.spring.service.TesteProdutoService" tests="1" skipped="0" failures="1" errors="0" timestamp="2025-11-20T00:45:50.605Z" hostname="DESKTOP-H6LJGCN" time="2.662">
+  <properties/>
+  <testcase name="testeSalvarProduto()" classname="com.testes.spring.service.TesteProdutoService" time="2.662">
+    <failure message="jakarta.persistence.EntityNotFoundException: Categoria não encontrado!" type="jakarta.persistence.EntityNotFoundException">jakarta.persistence.EntityNotFoundException: Categoria não encontrado!
+	at app//com.testes.spring.service.implement.ProdutoServiceImp.lambda$validaCategoria$1(ProdutoServiceImp.java:69)
+	at java.base@21.0.7/java.util.Optional.orElseThrow(Optional.java:403)
+	at app//com.testes.spring.service.implement.ProdutoServiceImp.validaCategoria(ProdutoServiceImp.java:69)
+	at app//com.testes.spring.service.implement.ProdutoServiceImp.salvar(ProdutoServiceImp.java:40)
+	at app//com.testes.spring.service.TesteProdutoService.testeSalvarProduto(TesteProdutoService.java:40)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Macinao\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
